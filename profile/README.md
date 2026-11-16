@@ -12,7 +12,7 @@
 </p>
 
 ```sh
-npx @kecan0406/ttheme@latest init
+npx ttheme@latest init
 ```
 
 <p align="center">
