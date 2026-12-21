@@ -2,8 +2,8 @@
 
 Start with [the docs](https://ttheme.dev/docs).
 
-A question about ttheme goes to
-[its Discussions](https://github.com/ttheme-project/ttheme/discussions).
+A question about ttheme goes to our
+[Discord](https://discord.gg/CAkvsW26TF) server.
 
 To report a bug or ask for something, open an issue in the repository it belongs
 to. Say what you ran, what you expected and what happened instead. For ttheme,
