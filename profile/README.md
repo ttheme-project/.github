@@ -18,5 +18,7 @@ npx ttheme@latest init
 <p align="center">
   <a href="https://ttheme.dev/">Site</a> |
   <a href="https://ttheme.dev/docs">Docs</a> |
-  <a href="https://ttheme.dev/browse">Browse</a>
+  <a href="https://ttheme.dev/browse">Browse</a> |
+  <a href="https://discord.gg/CAkvsW26TF">Discord</a> |
+  <a href="https://x.com/tthemedev">X (Twitter)</a>
 </p>
